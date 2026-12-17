@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect x="102" y="102" width="820" height="820" rx="185" fill="#F5F7FF"/>
+  <g fill="#14203B">
+    <rect x="207" y="212" width="284" height="598" rx="142"/>
+    <rect x="533" y="212" width="284" height="598" rx="142"/>
+  </g>
+  <rect x="237" y="242" width="224" height="538" rx="112" fill="#24CFF0"/>
+  <rect x="563" y="242" width="224" height="538" rx="112" fill="#FF5C58"/>
+  <g fill="#14203B">
+    <circle cx="349" cy="370" r="67"/>
+    <rect x="285" y="566" width="128" height="44" rx="12"/>
+    <rect x="327" y="524" width="44" height="128" rx="12"/>
+    <circle cx="675" cy="324" r="26"/>
+    <circle cx="675" cy="434" r="26"/>
+    <circle cx="620" cy="379" r="26"/>
+    <circle cx="730" cy="379" r="26"/>
+    <circle cx="675" cy="588" r="67"/>
+  </g>
+  <g id="check">
+    <circle cx="512" cy="711" r="138" fill="#F5F7FF"/>
+    <circle cx="512" cy="711" r="118" fill="#14203B"/>
+    <path fill="#64FFBD" d="M430 715 Q417 702 430 689 Q443 676 457 689 L491 723 L566 648 Q580 635 594 649 Q608 663 594 677 L505 766 Q491 780 477 766 Z"/>
+  </g>
+</svg>
